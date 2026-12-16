@@ -1,0 +1,15 @@
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\client\OpenMeteoClient.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\client\OpenMeteoParser.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\client\WeatherApi.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\client\WeatherApiException.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\model\City.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\model\CitySummary.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\model\DailyObservation.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\model\IngestionResult.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\repository\ObservationRepository.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\service\IngestionJobs.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\service\IngestionService.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\WeatherPipelineApplication.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\WeatherProperties.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\web\ApiExceptionHandler.java
+C:\Users\Daniele\Documents\portfolio-projects\03-java-weather-pipeline\src\main\java\it\danielearosio\weather\web\WeatherController.java

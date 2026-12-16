@@ -1,0 +1,44 @@
+spring:
+  application:
+    name: weather-pipeline
+  datasource:
+    url: jdbc:sqlite:weather.db
+    driver-class-name: org.sqlite.JDBC
+    hikari:
+      maximum-pool-size: 1          # SQLite accetta una sola scrittura alla volta
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+weather:
+  api-base-url: https://archive-api.open-meteo.com
+  ingest-on-startup: false          # true = scarica l'ultimo anno all'avvio
+  refresh-days: 14                  # giorni riscaricati dal job periodico
+  archive-lag-days: 7               # l'archivio Open-Meteo ha qualche giorno di ritardo
+  # refresh-cron: "0 30 6 * * *"    # decommenta per aggiornare ogni giorno alle 06:30
+  cities:
+    - name: Milano
+      latitude: 45.4642
+      longitude: 9.1900
+    - name: Torino
+      latitude: 45.0703
+      longitude: 7.6869
+    - name: Bologna
+      latitude: 44.4949
+      longitude: 11.3426
+    - name: Roma
+      latitude: 41.9028
+      longitude: 12.4964
+    - name: Napoli
+      latitude: 40.8518
+      longitude: 14.2681
+    - name: Bari
+      latitude: 41.1171
+      longitude: 16.8719
+    - name: Palermo
+      latitude: 38.1157
+      longitude: 13.3615
+    - name: Cagliari
+      latitude: 39.2238
+      longitude: 9.1217

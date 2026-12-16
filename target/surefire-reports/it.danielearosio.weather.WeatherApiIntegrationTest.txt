@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: it.danielearosio.weather.WeatherApiIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.460 s -- in it.danielearosio.weather.WeatherApiIntegrationTest

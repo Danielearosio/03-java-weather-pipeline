@@ -1,0 +1,6 @@
+it\danielearosio\weather\OpenMeteoParserTest.class
+it\danielearosio\weather\WeatherApiIntegrationTest$FakeApiConfig.class
+it\danielearosio\weather\IngestionServiceTest.class
+it\danielearosio\weather\WeatherApiIntegrationTest.class
+it\danielearosio\weather\ObservationRepositoryTest.class
+it\danielearosio\weather\TestDb.class

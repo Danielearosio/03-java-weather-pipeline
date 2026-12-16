@@ -1,0 +1,15 @@
+it\danielearosio\weather\WeatherPipelineApplication.class
+it\danielearosio\weather\client\OpenMeteoParser.class
+it\danielearosio\weather\client\WeatherApiException.class
+it\danielearosio\weather\service\IngestionService.class
+it\danielearosio\weather\model\City.class
+it\danielearosio\weather\WeatherProperties.class
+it\danielearosio\weather\client\OpenMeteoClient.class
+it\danielearosio\weather\model\CitySummary.class
+it\danielearosio\weather\repository\ObservationRepository.class
+it\danielearosio\weather\web\ApiExceptionHandler.class
+it\danielearosio\weather\model\IngestionResult.class
+it\danielearosio\weather\service\IngestionJobs.class
+it\danielearosio\weather\web\WeatherController.class
+it\danielearosio\weather\model\DailyObservation.class
+it\danielearosio\weather\client\WeatherApi.class
